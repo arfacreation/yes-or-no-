@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yes or no helper</title>
+     <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yes or No Helper</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+  background: linear-gradient(45deg, #ff6a00, #ee0979);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      color: #333;
+    }
+    .ask {
+      background-color: #fff;
+      padding: 25px 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      width: 300px;
+      text-align: center;
+    }
+    h1 {
+      margin-bottom: 20px;
+      color: #d6336c; /* medium pink */
+    }
+    input[type="text"] {
+      width: 100%;
+      padding: 10px 12px;
+      font-size: 16px;
+      border: 2px solid #d6336c;
+      border-radius: 6px;
+      margin-bottom: 20px;
+      box-sizing: border-box;
+    }
+    button {
+      background-color: #d6336c;
+      color: white;
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #b02655;
+    }
+    #h3 {
+      margin-top: 25px;
+      font-size: 22px;
+      font-weight: bold;
+      color: #d6336c;
+      min-height: 28px;
+    }
+  </style>
+</head>
+<body>
+  
+    <div class="ask">
+          <h1>Yes Or No Helper</h1> 
+        <input type="text" id="ask">
+        <h3 id="h3"></h3>
+        <button onclick="see()">Click to now</button>
+    </div>
+
+    <script>
+        let ask = document.getElementById("ask")
+        let show = document.getElementById("h3")
+        function see() {
+          
+            let vlaue = ["yes" , "no" ]
+let random = Math.floor(Math.random()*vlaue.length)
+if (random==0) {
+    show.textContent=vlaue[0]
+} else if (random ==1) {
+      show.textContent=vlaue[1]
+} 
+ if (ask.value  ==='') {
+                alert("Please fill the input first")
+                   show.innerHTML=""
+            }
+console.log(random);
+
+        }
+    </script>
+</body>
+</html>
